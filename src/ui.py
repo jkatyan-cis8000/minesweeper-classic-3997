@@ -4,7 +4,7 @@ from typing import Tuple
 from src.board import create_board, get_adjacent_mines
 from src.constants import DIFFICULTIES
 from src.game import create_game, make_move, toggle_flag, get_game_status
-from src.types import CellState
+from src.types import CellState, GameStatus, GameResult
 from src.utils import validate_move, format_cell
 
 
